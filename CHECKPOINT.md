@@ -1,6 +1,6 @@
 # AI_Learning checkpoint
 
-**Tanggal pembaruan:** 2026-11-24 (Asia/Bangkok) · **Status repository:** checkpoint riset video dan setup tool lokal; branch `main` terhubung ke `origin/main`.
+**Tanggal pembaruan:** 2026-11-29 (Asia/Bangkok) · **Status repository:** checkpoint riset video, setup tool lokal, dan instruksi troubleshooting Box; branch `main` terhubung ke `origin/main`.
 **Sumber:** 19 Facebook Reels yang diberikan pengguna. Catatan ini merangkum caption dan pengamatan yang tersedia; bukan transkrip lengkap atau implementasi teknik video.
 
 ## Uji ulang media yang semula gagal
@@ -65,3 +65,9 @@ Tingkat keyakinan di bawah mengikuti sumber yang tersedia: umumnya caption/metad
 - Belum ada provider model yang disiapkan di Free Claude Code; server proxy tidak berjalan. Penggunaan CLI melalui FCC belum siap sampai provider dipilih dan dihubungkan.
 - Klaim “gratis” berlaku untuk binary/open-source tool dan tier gratis provider. Kuota/ketentuan setiap provider berbeda, dan penggunaan key berbayar dapat menimbulkan biaya provider. Belum ada kredensial atau penggunaan provider melalui FCC pada checkpoint ini.
 - Pemasangan diverifikasi melalui versi binary, output installer, dan status **Running** di UI Claude Desktop. Tidak ada kode aplikasi yang ditambahkan ke repo ini.
+
+## Instruksi screenshot error dari Box (2026-11-29)
+
+Untuk pekerjaan di repo ini, jika terjadi error, hasil tidak sesuai, atau pekerjaan terhenti, periksa folder Box `[screenshoot_error]` terlebih dahulu. Cari screenshot terbaru yang cocok dengan proyek dan tugas, tampilkan serta analisis sebelum melanjutkan diagnosis. Jangan meminta pengguna mengirim ulang screenshot lewat chat jika file yang relevan dapat diakses di Box. Jika tidak ada screenshot yang cocok atau folder/file tidak dapat diakses, lanjutkan dari log dan hasil yang tersedia.
+
+Instruksi lengkap untuk sesi kerja berikutnya juga disimpan di `AGENTS.md`. Ini mengarahkan pemeriksaan saat error ditemukan selama pekerjaan; bukan pemantau latar belakang yang memberi notifikasi saat file baru diunggah.
